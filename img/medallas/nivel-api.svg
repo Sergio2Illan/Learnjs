@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Nivel completado: Consumir una API</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#18151f"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Disco y anillos: rareza rara = dos anillos de partículas -->
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#8052ff" stroke-opacity="0.45"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#a98bff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.33"/>
+  <circle cx="64" cy="64" r="51.5" fill="none" stroke="#8052ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0 6.74" transform="rotate(4 64 64)"/>
+  <circle cx="64" cy="64" r="47.5" fill="none" stroke="#a98bff" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round" stroke-dasharray="0 9 0 3"/>
+
+  <!-- Constelación: cliente y servidor intercambiando peticiones y respuestas -->
+  <g fill="none" stroke="#e4dbff" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 54 C 56 40, 70 40, 82 52"/>
+    <polyline points="76,50.5 82,52 82,45.5"/>
+    <path d="M82 76 C 70 88, 56 88, 44 74"/>
+    <polyline points="50,76 44,74 44,81"/>
+  </g>
+  <!-- Paquetes de datos viajando por cada arco -->
+  <g fill="#a98bff">
+    <circle cx="56" cy="45" r="1.5"/>
+    <circle cx="64" cy="43.5" r="1.5" fill-opacity="0.8"/>
+    <circle cx="72" cy="45" r="1.5" fill-opacity="0.6"/>
+    <circle cx="72" cy="83" r="1.5"/>
+    <circle cx="64" cy="84.5" r="1.5" fill-opacity="0.8"/>
+    <circle cx="56" cy="83" r="1.5" fill-opacity="0.6"/>
+  </g>
+  <!-- Llaves de JSON en el servidor -->
+  <g fill="none" stroke="#a98bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M89 56 q-3 0 -3 3 v2 q0 3 -2.5 3 q2.5 0 2.5 3 v2 q0 3 3 3"/>
+    <path d="M103 56 q3 0 3 3 v2 q0 3 2.5 3 q-2.5 0 -2.5 3 v2 q0 3 -3 3"/>
+  </g>
+  <g fill="#8052ff" fill-opacity="0.32">
+    <circle cx="38" cy="64" r="7"/>
+    <circle cx="96" cy="64" r="7"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="38" cy="64" r="3"/>
+    <circle cx="96" cy="64" r="3"/>
+  </g>
+</svg>

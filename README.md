@@ -1,15 +1,15 @@
 # learnJS
 
-Web para aprender **JavaScript intermedio construyendo interfaces reales**: menús, acordeones, filtros, clases, promesas y patrones de diseño. Cada ejercicio se escribe y se ejecuta en el navegador, y se corrige al momento con pruebas automáticas.
+Web para aprender **JavaScript intermedio construyendo interfaces reales**: menús, acordeones, filtros, clases, promesas, formularios, APIs y patrones de diseño. Cada ejercicio se escribe y se ejecuta en el navegador, y se corrige al momento con pruebas automáticas.
 
 ## Qué ofrece
 
-- **8 niveles y 23 ejercicios** que se desbloquean en orden. Si ya dominas un tema, puedes desbloquearlos todos.
+- **10 niveles y 29 ejercicios** que se desbloquean en orden. Si ya dominas un tema, puedes desbloquearlos todos.
 - **Editor con autocompletado** (Ctrl + Espacio) y una chuleta en cada nivel.
 - **Vista previa y consola en directo**, con los errores traducidos al español y la línea en la que ocurren.
 - **Pruebas automáticas** que explican qué objetivo falla y por qué.
 - **Ayuda en tres pasos**: tres pistas y, al final, la solución.
-- **Medallas**, 15 en total (comunes, raras y épicas), por completar niveles, acertar a la primera, no usar pistas o mantener una racha de días.
+- **Medallas**, 17 en total (comunes, raras y épicas), por completar niveles, acertar a la primera, no usar pistas o mantener una racha de días.
 - **El progreso se guarda en tu navegador** (`localStorage`). No hacen falta cuentas ni servidor.
 
 ## Temario
@@ -23,7 +23,9 @@ Web para aprender **JavaScript intermedio construyendo interfaces reales**: men�
 | 05 | Analíticas | 2 | Registrar eventos de uso y convertirlos en métricas con `reduce`. |
 | 06 | POO con clases | 4 | Getters, campos privados, herencia y componentes que se crean y se destruyen. |
 | 07 | Promesas y async/await | 4 | Crear promesas, `await`, gestión de errores, `Promise.all` / `allSettled` y límites de tiempo con `Promise.race`. |
-| 08 | Patrones de diseño | 3 | Observer, Strategy y Módulo con estado privado. |
+| 08 | Formularios con validación | 3 | Validación nativa con `validity`, errores accesibles con `aria-invalid` y `aria-describedby`, validar al salir del campo y envío asíncrono sin envíos dobles. |
+| 09 | Consumir una API | 3 | `fetch` con estados de carga y error, `respuesta.ok`, reintentar, paginación con «cargar más» y búsquedas cancelables con `AbortController`. |
+| 10 | Patrones de diseño | 3 | Observer, Strategy y Módulo con estado privado. |
 
 ## Cómo funciona por dentro
 

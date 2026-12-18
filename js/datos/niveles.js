@@ -7,6 +7,8 @@ import { nivelFiltros } from './nivel-filtros.js';
 import { nivelAnaliticas } from './nivel-analiticas.js';
 import { nivelPoo } from './nivel-poo.js';
 import { nivelPromesas } from './nivel-promesas.js';
+import { nivelFormularios } from './nivel-formularios.js';
+import { nivelApi } from './nivel-api.js';
 import { nivelPatrones } from './nivel-patrones.js';
 
-export const niveles = [nivelDatos, nivelDesplegables, nivelAcordeones, nivelFiltros, nivelAnaliticas, nivelPoo, nivelPromesas, nivelPatrones];
+export const niveles = [nivelDatos, nivelDesplegables, nivelAcordeones, nivelFiltros, nivelAnaliticas, nivelPoo, nivelPromesas, nivelFormularios, nivelApi, nivelPatrones];

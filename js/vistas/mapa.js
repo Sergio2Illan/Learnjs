@@ -59,7 +59,7 @@ function crearHero(niveles, aviso) {
     ]),
     crear('p', {
       clase: 'hero__texto',
-      texto: 'Atributos data-*, desplegables, acordeones, filtros, analíticas, clases, promesas y patrones de diseño. Ejercicios que se ejecutan en tu navegador y se corrigen al momento.',
+      texto: 'Atributos data-*, desplegables, acordeones, filtros, analíticas, clases, promesas, formularios, APIs y patrones de diseño. Ejercicios que se ejecutan en tu navegador y se corrigen al momento.',
     }),
     crear('div', { clase: 'hero__acciones' }, [
       crear('a', { clase: 'boton boton--acento', href: `#/${destino.nivel.id}/${destino.ejercicio.id}`, texto: textoBoton }),

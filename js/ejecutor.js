@@ -188,7 +188,8 @@ function ejecutarPrueba(ejercicio, codigo, prueba) {
   return new Promise((resolver) => {
     const iframe = crear('iframe', {
       clase: 'iframe-pruebas',
-      sandbox: 'allow-scripts',
+      // allow-forms hace falta para que se dispare submit; sigue sin allow-same-origin.
+      sandbox: 'allow-scripts allow-forms',
       title: 'Ejecución de pruebas',
       'aria-hidden': 'true',
       tabindex: '-1',

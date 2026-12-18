@@ -1,4 +1,4 @@
-// Nivel 8: patrones de diseño en JavaScript (Observer, Strategy y Módulo/Factory).
+// Nivel 10: patrones de diseño en JavaScript (Observer, Strategy y Módulo/Factory).
 
 export const nivelPatrones = {
   id: 'patrones',

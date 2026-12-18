@@ -103,7 +103,7 @@ export function renderizarEjercicio(contenedor, { nivel, indiceNivel, ejercicio,
     'aria-keyshortcuts': 'Control+Enter',
     texto: 'Comprobar',
   });
-  const vistaPrevia = crear('iframe', { clase: 'vista-previa', title: 'Vista previa del ejercicio', sandbox: 'allow-scripts' });
+  const vistaPrevia = crear('iframe', { clase: 'vista-previa', title: 'Vista previa del ejercicio', sandbox: 'allow-scripts allow-forms' });
   const consola = crear('ol', { clase: 'consola', 'aria-labelledby': 'consola-titulo' });
 
   const editor = crearEditor({
