@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Sin chuleta</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#17171c"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#2bc4a4" stroke-opacity="0.3"/>
+  <circle cx="64" cy="64" r="55" fill="none" stroke="#2bc4a4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.2"/>
+  <circle cx="64" cy="64" r="50.5" fill="none" stroke="#2bc4a4" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="0 13 0 4" transform="rotate(11 64 64)"/>
+  <g fill="none" stroke="#bff3e7" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 64Q64 40 92 64Q64 88 36 64Z"/>
+    <circle cx="64" cy="64" r="7"/>
+    <path d="M42 88L86 40"/>
+  </g>
+  <g fill="#2bc4a4" fill-opacity="0.3">
+    <circle cx="36" cy="64" r="5.5"/>
+    <circle cx="92" cy="64" r="5.5"/>
+    <circle cx="42" cy="88" r="5.5"/>
+    <circle cx="86" cy="40" r="5.5"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="36" cy="64" r="2.2"/>
+    <circle cx="92" cy="64" r="2.2"/>
+    <circle cx="42" cy="88" r="2.2"/>
+    <circle cx="86" cy="40" r="2.2"/>
+  </g>
+</svg>

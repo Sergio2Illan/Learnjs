@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Nivel completado: Desplegables</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#18151f"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#8052ff" stroke-opacity="0.45"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#a98bff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.33"/>
+  <circle cx="64" cy="64" r="51.5" fill="none" stroke="#8052ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0 6.74" transform="rotate(4 64 64)"/>
+  <circle cx="64" cy="64" r="47.5" fill="none" stroke="#a98bff" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round" stroke-dasharray="0 9 0 3"/>
+  <g fill="none" stroke="#e4dbff" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="38,38 90,38 90,52 38,52"/>
+    <polyline points="77,43 80.5,47 84,43"/>
+    <polygon points="38,58 90,58 90,92 38,92" stroke-opacity="0.45"/>
+    <path d="M46 68h30M46 76h24M46 84h28"/>
+  </g>
+  <g fill="#8052ff" fill-opacity="0.3">
+    <circle cx="38" cy="38" r="5.5"/>
+    <circle cx="90" cy="38" r="5.5"/>
+    <circle cx="90" cy="52" r="5.5"/>
+    <circle cx="38" cy="52" r="5.5"/>
+    <circle cx="46" cy="68" r="5.5"/>
+    <circle cx="46" cy="76" r="5.5"/>
+    <circle cx="46" cy="84" r="5.5"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="38" cy="38" r="2.2"/>
+    <circle cx="90" cy="38" r="2.2"/>
+    <circle cx="90" cy="52" r="2.2"/>
+    <circle cx="38" cy="52" r="2.2"/>
+    <circle cx="46" cy="68" r="2.2"/>
+    <circle cx="46" cy="76" r="2.2"/>
+    <circle cx="46" cy="84" r="2.2"/>
+  </g>
+</svg>

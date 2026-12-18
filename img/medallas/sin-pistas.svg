@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Sin pistas</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#18151f"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#8052ff" stroke-opacity="0.45"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#a98bff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.33"/>
+  <circle cx="64" cy="64" r="51.5" fill="none" stroke="#8052ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0 6.74" transform="rotate(4 64 64)"/>
+  <circle cx="64" cy="64" r="47.5" fill="none" stroke="#a98bff" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round" stroke-dasharray="0 9 0 3"/>
+  <g fill="none" stroke="#e4dbff" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="64,38 79,45 83,60 74,73 74,82 54,82 54,73 45,60 49,45"/>
+    <path d="M57 90h14M64 30v-4M86 40l3-3M42 40l-3-3M92 60h4M36 60h-4" stroke-opacity="0.6"/>
+  </g>
+  <g fill="#8052ff" fill-opacity="0.3">
+    <circle cx="64" cy="38" r="5.5"/>
+    <circle cx="79" cy="45" r="5.5"/>
+    <circle cx="83" cy="60" r="5.5"/>
+    <circle cx="74" cy="73" r="5.5"/>
+    <circle cx="74" cy="82" r="5.5"/>
+    <circle cx="54" cy="82" r="5.5"/>
+    <circle cx="54" cy="73" r="5.5"/>
+    <circle cx="45" cy="60" r="5.5"/>
+    <circle cx="49" cy="45" r="5.5"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="64" cy="38" r="2.2"/>
+    <circle cx="79" cy="45" r="2.2"/>
+    <circle cx="83" cy="60" r="2.2"/>
+    <circle cx="74" cy="73" r="2.2"/>
+    <circle cx="74" cy="82" r="2.2"/>
+    <circle cx="54" cy="82" r="2.2"/>
+    <circle cx="54" cy="73" r="2.2"/>
+    <circle cx="45" cy="60" r="2.2"/>
+    <circle cx="49" cy="45" r="2.2"/>
+  </g>
+</svg>

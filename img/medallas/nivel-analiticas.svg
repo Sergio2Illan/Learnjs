@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Nivel completado: Analíticas</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#18151f"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#8052ff" stroke-opacity="0.45"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#a98bff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.33"/>
+  <circle cx="64" cy="64" r="51.5" fill="none" stroke="#8052ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="0 6.74" transform="rotate(4 64 64)"/>
+  <circle cx="64" cy="64" r="47.5" fill="none" stroke="#a98bff" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round" stroke-dasharray="0 9 0 3"/>
+  <g fill="none" stroke="#e4dbff" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="36,36 36,92 94,92" stroke-opacity="0.45"/>
+    <polyline points="44,80 56,66 68,72 84,46"/>
+    <path d="M44 92v-6M56 92v-14M68 92v-10M84 92v-24" stroke-opacity="0.35"/>
+  </g>
+  <g fill="#8052ff" fill-opacity="0.3">
+    <circle cx="44" cy="80" r="5.5"/>
+    <circle cx="56" cy="66" r="5.5"/>
+    <circle cx="68" cy="72" r="5.5"/>
+    <circle cx="84" cy="46" r="5.5"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="44" cy="80" r="2.2"/>
+    <circle cx="56" cy="66" r="2.2"/>
+    <circle cx="68" cy="72" r="2.2"/>
+    <circle cx="84" cy="46" r="2.2"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Primer paso</title>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#17171c"/>
+      <stop offset="1" stop-color="#030304"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Disco y anillo de partículas: rareza común = un solo anillo -->
+  <circle cx="64" cy="64" r="62" fill="url(#fondo)"/>
+  <circle cx="64" cy="64" r="61.5" fill="none" stroke="#2bc4a4" stroke-opacity="0.3"/>
+  <circle cx="64" cy="64" r="55" fill="none" stroke="#2bc4a4" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="0 7.2"/>
+  <circle cx="64" cy="64" r="50.5" fill="none" stroke="#2bc4a4" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="0 13 0 4" transform="rotate(11 64 64)"/>
+
+  <!-- Constelación: una escalera que sube -->
+  <g fill="none" stroke="#bff3e7" stroke-opacity="0.75" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="38,86 55,86 55,69 72,69 72,52 89,52"/>
+  </g>
+  <g fill="#2bc4a4" fill-opacity="0.28">
+    <circle cx="38" cy="86" r="5"/>
+    <circle cx="55" cy="86" r="5"/>
+    <circle cx="55" cy="69" r="5"/>
+    <circle cx="72" cy="69" r="5"/>
+    <circle cx="72" cy="52" r="5"/>
+    <circle cx="89" cy="52" r="8"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="38" cy="86" r="2"/>
+    <circle cx="55" cy="86" r="2.2"/>
+    <circle cx="55" cy="69" r="2"/>
+    <circle cx="72" cy="69" r="2.2"/>
+    <circle cx="72" cy="52" r="2"/>
+    <circle cx="89" cy="52" r="3.4"/>
+  </g>
+  <!-- Destello de la meta -->
+  <path d="M89 40v6M89 58v6M77 52h6M95 52h6" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
